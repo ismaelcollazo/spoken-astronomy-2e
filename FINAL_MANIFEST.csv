@@ -1,0 +1,201 @@
+module,title,print_pages,first_print_page,last_print_page,pages,chunks,words,bytes,duration_s,sha256,file
+frontmatter_preface,Preface,1-10,1,10,10,41,4146,23958957,1497.41,4e9e4d5e6a38e4947c1af6365f1559e67b9d93183b2527a2017214f28ebf33f9,frontmatter_preface.mp3
+ch01_introduction,Chapter 1 Introduction: Science and the Universe: a Brief Tour,11-12,11,12,2,9,884,4569261,285.55,50b1e1df90f011282eda5b206d9f2e6c1e9ead1d20bfa2ef04903bba00b1c747,ch01_introduction.mp3
+ch01_section_1_1,"Chapter 1, Section 1.1: The Nature of Astronomy",13,13,13,0,2,204,1090221,68.11,9321c9d31f05b880b6af4260f770e84cbf6bb83c8957aaa4925fc84e4531d5a6,ch01_section_1_1.mp3
+ch01_section_1_2,"Chapter 1, Section 1.2: The Nature of Science",13-14,13,14,2,11,1130,6031533,376.94,f0d0b3fa29b8cabadf50f5b1d1c5c076f66e0c47a1f9fc4367401540c1deeb29,ch01_section_1_2.mp3
+ch01_section_1_3,"Chapter 1, Section 1.3: The Laws of Nature",15,15,15,0,5,480,2506413,156.62,da46770b76cbd1ccd71d8bdb9d3309a1a727929a56e0fbad9eafdc27560590a6,ch01_section_1_3.mp3
+ch01_section_1_4,"Chapter 1, Section 1.4: Numbers in Astronomy",15-16,15,16,2,8,835,4901037,306.29,5a10cf80a357a044151cf9dc0ec9abafc59d721aa7a38f83408fbe7fc128d067,ch01_section_1_4.mp3
+ch01_section_1_5,"Chapter 1, Section 1.5: Consequences of Light Travel Time",17,17,17,1,6,601,2927661,182.95,3120e0ce082caaf8cfb83e69552b39dfede0a41010367c38f1c3101003599a74,ch01_section_1_5.mp3
+ch01_section_1_6,"Chapter 1, Section 1.6: A Tour of the Universe",18-22,18,22,5,26,2752,13964589,872.76,5c521d6e16565249e47ab60924bf16a8363d06cafac193116e6df9dd5e3e64d6,ch01_section_1_6.mp3
+ch01_section_1_7,"Chapter 1, Section 1.7: The Universe on the Large Scale",23-26,23,26,4,12,1229,6668589,416.76,05cf7f982c09b9508bfe66cdebdb98559cba26dbcd1f39141d432fb9ba275bee,ch01_section_1_7.mp3
+ch01_section_1_8,"Chapter 1, Section 1.8: The Universe of the Very Small",27,27,27,1,7,713,3759789,234.96,275a7ecaea42217a6704fee61c992509390cd3101e2dbae27eb9982ea5579f5c,ch01_section_1_8.mp3
+ch01_section_1_9,"Chapter 1, Section 1.9: A Conclusion and a Beginning",28-30,28,30,3,13,1366,7939245,496.18,2850b6f6d806630dffe6346bab573c74c613c3a508f18ac03fdc81db40673d1c,ch01_section_1_9.mp3
+ch02_introduction,Chapter 2 Introduction: Observing the Sky: the Birth of Astronomy,31,31,31,1,4,450,2262189,141.36,276956131e6f1d24d504a284d59034bc082a1e97683c8d00c58a3a2996a858ba,ch02_introduction.mp3
+ch02_section_2_1,"Chapter 2, Section 2.1: The Sky Above",32-40,32,40,9,62,6475,32301741,2018.83,86a29d9d1386bb6b69a83c2d8e0f9053761e0da4d7442950e2450e0d06862517,ch02_section_2_1.mp3
+ch02_section_2_2,"Chapter 2, Section 2.2: Ancient Astronomy",41-47,41,47,7,58,6033,30275373,1892.18,4568bffce0e1f0d7dfef8df9e968aebcdc966e90b7e0b36ce79aafdb1953ff5d,ch02_section_2_2.mp3
+ch02_section_2_3,"Chapter 2, Section 2.3: Astrology and Astronomy",48-51,48,51,4,24,2537,13577517,848.57,2d2000fbbaa87ec7593ca3e0628ba4ec6407e2d2b19019f9a20232beaab12b36,ch02_section_2_3.mp3
+ch02_section_2_4,"Chapter 2, Section 2.4: The Birth of Modern Astronomy",52-66,52,66,15,63,6735,39408429,2463.0,d12df08d45ec29b6b3813a219e61a06290595d572d61fdddb80ab753148a39db,ch02_section_2_4.mp3
+ch03_introduction,Chapter 3 Introduction: Orbits and Gravity,67,67,67,1,4,368,1855149,115.92,bf969cfbc367d727d0ef98f8fcfb6874774317618a1101a8b5a08d14ab965744,ch03_introduction.mp3
+ch03_section_3_1,"Chapter 3, Section 3.1: The Laws of Planetary Motion",68-72,68,72,5,39,4055,21287085,1330.42,6e4e012125b058d789dd015f9433c1490ce6513ccb474d5354e7a04b4ee393cd,ch03_section_3_1.mp3
+ch03_section_3_2,"Chapter 3, Section 3.2: Newton’s Great Synthesis",73-77,73,77,5,30,3013,15318189,957.36,51fa5774bf8235111b9d4f5ff05d73cb79b4f0e3a7336e57da4b27736586243e,ch03_section_3_2.mp3
+ch03_section_3_3,"Chapter 3, Section 3.3: Newton’s Universal Law of Gravitation",78-82,78,82,5,23,2459,12993453,812.06,811f5b5c13f09f6bbe6abfce4dfea9724cabdd53fdb1c33bc1c62a9e50f45f7c,ch03_section_3_3.mp3
+ch03_section_3_4,"Chapter 3, Section 3.4: Orbits in the Solar System",83-84,83,84,2,13,1333,7093677,443.33,738f75010e03de5afb68c0a1c785462ea670c12070012ac27299bbb965655ac9,ch03_section_3_4.mp3
+ch03_section_3_5,"Chapter 3, Section 3.5: Motions of Satellites and Spacecraft",85-87,85,87,3,14,1493,7791405,486.94,c6b50f0c1411019fd54a707129482ba002077ad49322da196b8d2ae987883809,ch03_section_3_5.mp3
+ch03_section_3_6,"Chapter 3, Section 3.6: Gravity with More Than Two Bodies",88-98,88,98,11,37,3963,23442477,1465.13,97ad14494c44ba1ef2a4aadd1dcf2d1184005aea4edb3a1a7ea67680ead83473,ch03_section_3_6.mp3
+ch04_introduction,"Chapter 4 Introduction: Earth, Moon, and Sky",99,99,99,1,4,396,2054061,128.35,7a2403319f0e38afdec90893f69bb4ff67b616655af57d9f031134339e85e440,ch04_introduction.mp3
+ch04_section_4_1,"Chapter 4, Section 4.1: Earth and Sky",100-102,100,102,3,21,2197,11505837,719.09,0c46226358a3d2210e4336ee1a6a3f4170cabd1c88f7e19150940103d7691d67,ch04_section_4_1.mp3
+ch04_section_4_2,"Chapter 4, Section 4.2: The Seasons",103-108,103,108,6,44,4533,22877613,1429.82,50b5797b002d98bdc3b59a17c4a236c3e969594997392ad63adfd32f76e93959,ch04_section_4_2.mp3
+ch04_section_4_3,"Chapter 4, Section 4.3: Keeping Time",109-111,109,111,3,26,2566,12942381,808.87,bbd7b6abf477deb85ba62f658a58c42fa87145e8299f6ef648eead8db9b7c03c,ch04_section_4_3.mp3
+ch04_section_4_4,"Chapter 4, Section 4.4: The Calendar",112-114,112,114,3,15,1588,8708781,544.27,fcee2f9a0b521cc6636d93fcc158b26a499bfb93b7df3ca14e07422981af017b,ch04_section_4_4.mp3
+ch04_section_4_5,"Chapter 4, Section 4.5: Phases and Motions of the Moon",115-119,115,119,5,32,3161,14691117,918.17,ab21a78811c8c0a372c2beef5ce81d41bbc6248a8628feebf3743718feb9ed23,ch04_section_4_5.mp3
+ch04_section_4_6,"Chapter 4, Section 4.6: Ocean Tides and the Moon",120-122,120,122,3,25,2523,12214701,763.39,c066b5e5a825535ebf82a61ac18813edc5ec620a870e5c1ab66f210cfacb92b7,ch04_section_4_6.mp3
+ch04_section_4_7,"Chapter 4, Section 4.7: Eclipses of the Sun and Moon",123-138,123,138,16,65,7068,37400109,2337.48,c3481ae56aca274ecafe968813085111bf9b20ccb40dab665acf15913627de49,ch04_section_4_7.mp3
+ch05_introduction,Chapter 5 Introduction: Radiation and Spectra,139,139,139,1,4,376,1915053,119.66,329668305e0f57732d48004e09460f9439b30a55f31fd80e791e51a0d9994e8b,ch05_introduction.mp3
+ch05_section_5_1,"Chapter 5, Section 5.1: The Behavior of Light",140-146,140,146,7,38,4080,21507885,1344.22,7f332a6b5ce962ee36b23a1335b05f1f6fe0d502e3d3faaa5ef87d679970528d,ch05_section_5_1.mp3
+ch05_section_5_2,"Chapter 5, Section 5.2: The Electromagnetic Spectrum",147-153,147,153,7,42,4423,24859821,1553.71,314fe88a713afdeb654b68aed2422a22bc6939b47bdb55f6d570899b503e6577,ch05_section_5_2.mp3
+ch05_section_5_3,"Chapter 5, Section 5.3: Spectroscopy in Astronomy",154-157,154,157,4,30,3287,17076525,1067.26,e2c98378c190aea165a075bb24aaa27908e92b719faabdd3884b9cf2de00927e,ch05_section_5_3.mp3
+ch05_section_5_4,"Chapter 5, Section 5.4: The Structure of the Atom",158-162,158,162,5,33,3455,18461229,1153.8,f6b24a0ee620c24a97f274c442718d4a3bc832f2cda7b5c9c9b9645269c57b9b,ch05_section_5_4.mp3
+ch05_section_5_5,"Chapter 5, Section 5.5: Formation of Spectral Lines",163-166,163,166,4,31,3301,16996653,1062.26,57e31788cda48ce180d9992fb8fc79a6ffb1a0e5800e17cd9c01a71753a0bb5f,ch05_section_5_5.mp3
+ch05_section_5_6,"Chapter 5, Section 5.6: The Doppler Effect",167-178,167,178,12,39,4215,24661677,1541.33,40467dc75526d8638c2d76dc5892bc9c2297411149280b7c5d6fefc21b5506e5,ch05_section_5_6.mp3
+ch06_introduction,Chapter 6 Introduction: Astronomical Instruments,179,179,179,1,4,399,2262573,141.38,fdb8b975078109f59ebb3977be6da832d9ca961d46b0bea4e50417b49307ada5,ch06_introduction.mp3
+ch06_section_6_1,"Chapter 6, Section 6.1: Telescopes",180-185,180,185,6,45,4670,23857581,1491.07,6cc422df4a16e2f6d72fe2f416c8a64f56f9ba9555f4e796d2aa3c9965e0b3fb,ch06_section_6_1.mp3
+ch06_section_6_2,"Chapter 6, Section 6.2: Telescopes Today",186-195,186,195,10,44,4747,26631213,1664.42,b11b5b386d4f09122e5b58134248d268c0edb7261ae4219df28c27fd040982c4,ch06_section_6_2.mp3
+ch06_section_6_3,"Chapter 6, Section 6.3: Visible-Light Detectors and Instruments",196-198,196,198,3,20,2128,11815725,738.46,bfd8e690735f4f68eefc637c75a6953d487551fbfe001c60ccc9b879890cb4fa,ch06_section_6_3.mp3
+ch06_section_6_4,"Chapter 6, Section 6.4: Radio Telescopes",199-205,199,205,7,35,3632,21700653,1356.26,ba933c19b2b7e133683162b98bad241d9a0137990e0a90bbc236544f0600b171,ch06_section_6_4.mp3
+ch06_section_6_5,"Chapter 6, Section 6.5: Observations outside Earth’s Atmosphere",206-211,206,211,6,31,3194,18380205,1148.74,f24d3928f6239b0ee7195ca93e08efcea8b5b40d76a11051d0e5d929cda86380,ch06_section_6_5.mp3
+ch06_section_6_6,"Chapter 6, Section 6.6: The Future of Large Telescopes",212-220,212,220,9,38,4025,25120557,1570.01,3877e31250673f99c1b38b99dfe84486b661abad25ce92e900e6e35603225c46,ch06_section_6_6.mp3
+ch07_introduction,Chapter 7 Introduction: Other Worlds: an Introduction to the Solar System,221,221,221,1,5,468,2532141,158.23,da737e4e5d9855aed3ae04b1eebd50e1a633c134fea9a81665f5f8a91656ad04,ch07_introduction.mp3
+ch07_section_7_1,"Chapter 7, Section 7.1: Overview of Our Planetary System",222-232,222,232,11,57,5935,32933037,2058.29,21c9fbb882a825677418c7bd9e7f466fd0e217747180a5d2b6b4d4deddd81d83,ch07_section_7_1.mp3
+ch07_section_7_2,"Chapter 7, Section 7.2: Composition and Structure of Planets",233-236,233,236,4,30,3151,16527405,1032.94,5f804bc156f33867be20f07f9ecc3eeadd2caad38c40e626c4c7903a991d777a,ch07_section_7_2.mp3
+ch07_section_7_3,"Chapter 7, Section 7.3: Dating Planetary Surfaces",237-240,237,240,4,21,2210,11701293,731.3,2f5d101943ff303fc5b6e2b5effb569f093714eb9198a21d443212fbb8c9c5f7,ch07_section_7_3.mp3
+ch07_section_7_4,"Chapter 7, Section 7.4: Origin of the Solar System",241-250,241,250,10,39,4124,22251693,1390.7,5e8c0e3d07d0fe1e123edc389b391fe0339dc28989261f4645e0b5217805c713,ch07_section_7_4.mp3
+ch08_introduction,Chapter 8 Introduction: Earth As a Planet,251,251,251,1,4,418,2090925,130.66,104bc90a3a666aa71bdf421d644d8688d7d12311c4ebe7f7d643b1d3bd042d79,ch08_introduction.mp3
+ch08_section_8_1,"Chapter 8, Section 8.1: The Global Perspective",252-255,252,255,4,25,2503,13345197,834.05,827a9ef474118e76ee119cc14cfdd221e58d792b2c6c358f685f9df096e06ac0,ch08_section_8_1.mp3
+ch08_section_8_2,"Chapter 8, Section 8.2: Earth’s Crust",256-262,256,262,7,45,4776,25244973,1577.78,116aff2cd9a64aa72eed2074b4ee7cd7bf05202532e5d03b1b173a774e26f302,ch08_section_8_2.mp3
+ch08_section_8_3,"Chapter 8, Section 8.3: Earth’s Atmosphere",263-266,263,266,4,24,2601,14127789,882.96,fbaedcd68cc9ef35991bbe7c75323742b28d21bebebf1ce0a1825d86a7a74a24,ch08_section_8_3.mp3
+ch08_section_8_4,"Chapter 8, Section 8.4: Life, Chemical Evolution, and Climate Change",267-271,267,271,5,33,3509,19061421,1191.31,ef5a8f327ee9a8983876221fe186506b7fea55bfdea551c3d0e922cf7e6945bf,ch08_section_8_4.mp3
+ch08_section_8_5,"Chapter 8, Section 8.5: Cosmic Influences on the Evolution of Earth",272-284,272,284,13,50,5458,31988781,1999.27,9ce477f58019e8dd8f1b658aebe8b5d139220becf0724af2521377fd26e6b174,ch08_section_8_5.mp3
+ch09_introduction,Chapter 9 Introduction: Cratered Worlds,285,285,285,0,4,392,2003757,125.21,9765cceebbbf268764f437dec4dc63fe52c0259377a5e523f31ab3fc6a370db1,ch09_introduction.mp3
+ch09_section_9_1,"Chapter 9, Section 9.1: General Properties of the Moon",285-290,285,290,6,26,2718,14932653,933.26,577728bb325a2231b42ef7e0bf63a369a55251fb2e89d81c410c8df4b600f4c3,ch09_section_9_1.mp3
+ch09_section_9_2,"Chapter 9, Section 9.2: The Lunar Surface",291-295,291,295,5,21,2258,12083757,755.21,405ee20d8ba4380082ca3e9ada0923f758296527ef247327531a9039c6869e3c,ch09_section_9_2.mp3
+ch09_section_9_3,"Chapter 9, Section 9.3: Impact Craters",296-301,296,301,6,33,3468,18221997,1138.85,570f7b3245a1c5302cb5ab85b894d46538c7d2fa78c4293c0912b090331f167c,ch09_section_9_3.mp3
+ch09_section_9_4,"Chapter 9, Section 9.4: The Origin of the Moon",302,302,302,1,8,872,4642221,290.11,b278f6c642dc1725a05d7d3e196d00e678ed5438a89114ef04a10537c491eb6e,ch09_section_9_4.mp3
+ch09_section_9_5,"Chapter 9, Section 9.5: Mercury",303-316,303,316,14,55,5763,33252909,2078.28,2d3b3716a26779d483c5df51c7319accbd11d72a6378dcf1f29b810ccbc9812c,ch09_section_9_5.mp3
+ch10_introduction,Chapter 10 Introduction: Earthlike Planets: Venus and Mars,317,317,317,0,4,405,2194221,137.11,d7b631b0c90a46136514b80c90bdfac025e60c2c01756e2b53f4d3926433fa4c,ch10_introduction.mp3
+ch10_section_10_1,"Chapter 10, Section 10.1: The Nearest Planets: An Overview",317-322,317,322,6,27,2880,15613101,975.79,17bd046a2ff82208bc680f925290a45d16c4e41fed6a914a61d38d3a573fd5dc,ch10_section_10_1.mp3
+ch10_section_10_2,"Chapter 10, Section 10.2: The Geology of Venus",323-327,323,327,5,31,3241,17503917,1093.97,910eff4854e00db5951b0ea762a22ddbafaeae01c0c0094a41148ffba5c6ea8f,ch10_section_10_2.mp3
+ch10_section_10_3,"Chapter 10, Section 10.3: The Massive Atmosphere of Venus",328-330,328,330,3,17,1826,9933741,620.83,e1803796793c4b1cc902a2c16d23d2a5112e4b8544d9f2fca786cc30c557cd4e,ch10_section_10_3.mp3
+ch10_section_10_4,"Chapter 10, Section 10.4: The Geology of Mars",331-339,331,339,9,53,5487,29772333,1860.74,43635d0e3f1b701dabbf798e2252b1a29454d8cc4972dec0d6688082419188a1,ch10_section_10_4.mp3
+ch10_section_10_5,"Chapter 10, Section 10.5: Water and Life on Mars",340-350,340,350,11,68,6996,37757997,2359.85,fabfc1a5f9e8caac40bec616e32f59b312321c025392bd119654777a1e084b24,ch10_section_10_5.mp3
+ch10_section_10_6,"Chapter 10, Section 10.6: Divergent Planetary Evolution",351-358,351,358,8,25,2778,18006957,1125.41,b0c7aef29c9ce8b809b1293a6fa8a1066219e1b62458259ac6afc0b71218c77e,ch10_section_10_6.mp3
+ch11_introduction,Chapter 11 Introduction: the Giant Planets,359,359,359,1,4,371,1982637,123.89,f4e9dd14bf94d51a8d8724f4818307d23e3c61fbc8e3024675670b4db8748223,ch11_introduction.mp3
+ch11_section_11_1,"Chapter 11, Section 11.1: Exploring the Outer Planets",360-364,360,364,5,28,2878,16109229,1006.8,98fe6317f0c28ce0a3ad0244b3bf6447e39a0fa562cc8b54c28319910b985028,ch11_section_11_1.mp3
+ch11_section_11_2,"Chapter 11, Section 11.2: The Giant Planets",365-370,365,370,6,43,4514,24445869,1527.84,8c0bd132c102264c2d4bfd9f2c50e90b9ff3410ade2f36771bab5bb5aa0511c4,ch11_section_11_2.mp3
+ch11_section_11_3,"Chapter 11, Section 11.3: Atmospheres of the Giant Planets",371-386,371,386,16,81,8626,50692269,3168.24,13254f72e09aa5272beaf56824bb69e08056d092b0e32f5208f61ee4da985ec8,ch11_section_11_3.mp3
+ch12_introduction,"Chapter 12 Introduction: Rings, Moons, and Pluto",387,387,387,1,5,446,2451885,153.22,504f8d3073ae3fd2afa13aad7f1255aa276f4ed9f5cd889803fcd776111da3ce,ch12_introduction.mp3
+ch12_section_12_1,"Chapter 12, Section 12.1: Ring and Moon Systems Introduced",388,388,388,1,10,1075,5902509,368.88,7c92a49971be19249cca1f86bed440d799f46706a7b115f6066b4013e2d6d37b,ch12_section_12_1.mp3
+ch12_section_12_2,"Chapter 12, Section 12.2: The Galilean Moons of Jupiter",389-397,389,397,9,48,5039,27287853,1705.46,02c3a31f36b26303c3458603a53e4b707a09be49e4894bb00f5e7ef1138d9834,ch12_section_12_2.mp3
+ch12_section_12_3,"Chapter 12, Section 12.3: Titan and Triton",398-402,398,402,5,26,2686,15098925,943.66,411103e803731a8f80999021344e9bc45c6092301da2bd730d57504e0a54a911,ch12_section_12_3.mp3
+ch12_section_12_4,"Chapter 12, Section 12.4: Pluto and Charon",403-409,403,409,7,40,4311,23017773,1438.58,269dd183aca16e5919a2a9e911a38532d40050fe99bdb1d8df83e95894260d99,ch12_section_12_4.mp3
+ch12_section_12_5,"Chapter 12, Section 12.5: Planetary Rings (and Enceladus)",410-426,410,426,17,75,7861,46439853,2902.46,c9794f5b23bb6348cd63600bb68246f1d008cd0fa8341d955721301f05ab3738,ch12_section_12_5.mp3
+ch13_introduction,Chapter 13 Introduction: Comets and Asteroids: Debris of the Solar System,427,427,427,1,4,407,2153517,134.57,f4d3b4a534804daccc177e7b4a4afd7ffcad8c7e03e4c86c71feb6f12cc5370c,ch13_introduction.mp3
+ch13_section_13_1,"Chapter 13, Section 13.1: Asteroids",428-437,428,437,10,59,6276,35051949,2190.72,506048ef4419f4c68e33f7a38a86073910781ae62b3feffb14988adba3d8d435,ch13_section_13_1.mp3
+ch13_section_13_2,"Chapter 13, Section 13.2: Asteroids and Planetary Defense",438-441,438,441,4,26,2675,14739501,921.19,545deb638a6e07870d039379365cb534f4eb2e47288edbc6b4a29e08f7c41640,ch13_section_13_2.mp3
+ch13_section_13_3,"Chapter 13, Section 13.3: The “Long-Haired” Comets",442-450,442,450,9,53,5573,29703597,1856.45,22042f07177093419e932337faf69b9f18d68a30cad3dca25a030eb5bde682c4,ch13_section_13_3.mp3
+ch13_section_13_4,"Chapter 13, Section 13.4: The Origin and Fate of Comets and Related Objects",451-466,451,466,16,67,7252,42621357,2663.81,cf7150a77ee36eff5d804181337c859c9c612daee12b46e95acb23ee70fb3793,ch13_section_13_4.mp3
+ch14_introduction,Chapter 14 Introduction: Cosmic Samples and the Origin of the Solar System,467,467,467,1,4,386,2081325,130.06,8cab99a4caba8a7c7a04470fc39ba0e9b3359d00d49b5a0aa4f2108814141555,ch14_introduction.mp3
+ch14_section_14_1,"Chapter 14, Section 14.1: Meteors",468-472,468,472,5,23,2447,12573741,785.83,6a16ccd882b1de03c2f48f9eedb9d0af9515dbd6970a97b20baddf08c75268c3,ch14_section_14_1.mp3
+ch14_section_14_2,"Chapter 14, Section 14.2: Meteorites: Stones from Heaven",473-477,473,477,5,32,3479,18820653,1176.26,5291f034f5c6163adcec2d6a00af3d89e5fef95a4abfdc14ee5f37b5f5e2d06c,ch14_section_14_2.mp3
+ch14_section_14_3,"Chapter 14, Section 14.3: Formation of the Solar System",478-483,478,483,6,35,3794,20550957,1284.41,77ce982397366955465725feb767d6307b2636688b16c26a549fc34c1d728825,ch14_section_14_3.mp3
+ch14_section_14_4,"Chapter 14, Section 14.4: Comparison with Other Planetary Systems",484-487,484,487,4,35,3593,19905837,1244.09,718c28286785f4ead27d45e7ca65bb4d5e9d4a2d2f25f9ee18f6c36c58b35aca,ch14_section_14_4.mp3
+ch14_section_14_5,"Chapter 14, Section 14.5: Planetary Evolution",488-500,488,500,13,45,5008,29098797,1818.65,634063cedd8ee6072c0099584afa7b8abb4d014d3edaedf738b60ae056c472f2,ch14_section_14_5.mp3
+ch15_introduction,Chapter 15 Introduction: the Sun: a Garden-Variety Star,501,501,501,1,5,510,2634669,164.64,d1eb32aa6593492da8a69396975ddc22e789678666ff06f682e840485f0331dc,ch15_introduction.mp3
+ch15_section_15_1,"Chapter 15, Section 15.1: The Structure and Composition of the Sun",502-511,502,511,10,62,6392,33368877,2085.53,32a2102935758543e0b522f6237df98462b3d6c1b88273033a455ad5dad85e77,ch15_section_15_1.mp3
+ch15_section_15_2,"Chapter 15, Section 15.2: The Solar Cycle",512-516,512,516,5,33,3461,18148653,1134.26,69f19128b6c0a3c43899481355a3bb426ab763ce726919704a18e5ab8f86888f,ch15_section_15_2.mp3
+ch15_section_15_3,"Chapter 15, Section 15.3: Solar Activity above the Photosphere",517-520,517,520,4,24,2451,13440045,839.98,6944481b5de144d4406d1b267d6521a7d9cd77937d48b243c5319e3718179b0a,ch15_section_15_3.mp3
+ch15_section_15_4,"Chapter 15, Section 15.4: Space Weather",521-534,521,534,14,54,5704,33878061,2117.35,f401ce9ccaf448a5eb1a7ccfa42d26e6ee1eb64cdb2adc23442d6a295699104a,ch15_section_15_4.mp3
+ch16_introduction,Chapter 16 Introduction: the Sun: a Nuclear Powerhouse,535,535,535,0,3,281,1556397,97.25,a7ffe4af71ea99ff869b4785ab8c3559cea05961598d3d34b034b87b5ad2076f,ch16_introduction.mp3
+ch16_section_16_1,"Chapter 16, Section 16.1: Sources of Sunshine: Thermal and Gravitational Energy",535-537,535,537,3,16,1577,8185389,511.56,7e06c21158705a70a349575216b6989126ae409ba933d46c199d8577983c9e59,ch16_section_16_1.mp3
+ch16_section_16_2,"Chapter 16, Section 16.2: Mass, Energy, and the Theory of Relativity",538-546,538,546,9,61,6377,34461741,2153.83,d0e6965905608ed2c9a315f8354facec5e8d8ece9a23745a18af76e95228a129,ch16_section_16_2.mp3
+ch16_section_16_3,"Chapter 16, Section 16.3: The Solar Interior: Theory",547-552,547,552,6,46,4998,25776813,1611.02,057ec6ac52eb4012a2f3fba42bbcab5e12c5a5fd729a8b18229d2a8b63b7be74,ch16_section_16_3.mp3
+ch16_section_16_4,"Chapter 16, Section 16.4: The Solar Interior: Observations",553-564,553,564,12,55,5983,33954477,2122.13,4924bc590be575278d6f23dba5592d8a3742fafae888d8b218181030e47b5db2,ch16_section_16_4.mp3
+ch17_introduction,Chapter 17 Introduction: Analyzing Starlight,565,565,565,0,4,373,1889325,118.06,b68fad3e0128041c933188478979530eaf8d77b0c886fd500884f4868b7bd0a4,ch17_introduction.mp3
+ch17_section_17_1,"Chapter 17, Section 17.1: The Brightness of Stars",565-568,565,568,4,25,2404,13092909,818.28,2365092d60b06901fe25381a098db2495f89888a38468dc066bc3c0aafa5d514,ch17_section_17_1.mp3
+ch17_section_17_2,"Chapter 17, Section 17.2: Colors of Stars",569-570,569,570,2,12,1235,6636717,414.77,a5a4093bdf225538b31de120226f00131ed054b2189ef88ce922e6475080e561,ch17_section_17_2.mp3
+ch17_section_17_3,"Chapter 17, Section 17.3: The Spectra of Stars (and Brown Dwarfs)",571-577,571,577,7,44,4500,25257645,1578.58,f5b7849f7b789cf1c62ec74ab35ef9d8c16c471bdf5e17fbf506354ef571fb9c,ch17_section_17_3.mp3
+ch17_section_17_4,"Chapter 17, Section 17.4: Using Spectra to Measure Stellar Radius, Composition, and Motion",578-592,578,592,15,78,8235,44128173,2757.98,35f32c7a0259d8a432180fdecc82b08c695f524d02644f819189a65eefe4660b,ch17_section_17_4.mp3
+ch18_introduction,Chapter 18 Introduction: the Stars: a Celestial Census,593,593,593,0,4,453,2415021,150.91,1b5e5ab2d6baa81c11f0bcfcaf188a4ff3a1c0ad5fd2c2f309ceee281599eab6,ch18_introduction.mp3
+ch18_section_18_1,"Chapter 18, Section 18.1: A Stellar Census",593-596,593,596,4,23,2324,11520813,720.02,5796c1fa497318e4a61c162ab0e774c88b9dc2b61d3cf18c5b73e7fa480e1784,ch18_section_18_1.mp3
+ch18_section_18_2,"Chapter 18, Section 18.2: Measuring Stellar Masses",597-603,597,603,7,55,5656,29436333,1839.74,fe79cdf248cbbd954f13525464d1abc3ef12f88e398c28d9d11004792ff48e71,ch18_section_18_2.mp3
+ch18_section_18_3,"Chapter 18, Section 18.3: Diameters of Stars",604-608,604,608,5,38,3803,19611309,1225.68,780168ae3ede65fe7db923d6b89f70ac4451fa4a093b6ffdf2e2a2b325773c19,ch18_section_18_3.mp3
+ch18_section_18_4,"Chapter 18, Section 18.4: The H–R Diagram",609-624,609,624,16,84,9044,49210413,3075.62,eec8ca2c69de5fd29cf57501c719478989b4aa02490075a0f2204335edeaf2ce,ch18_section_18_4.mp3
+ch19_introduction,Chapter 19 Introduction: Celestial Distances,625,625,625,1,5,458,2341293,146.3,fdf2f1c321c7964e9125def39a9a301c62afe2364cf20d545a2b5b5f1be17ed5,ch19_introduction.mp3
+ch19_section_19_1,"Chapter 19, Section 19.1: Fundamental Units of Distance",626-628,626,628,3,17,1772,9933741,620.83,53814e20b2df76cd5f3b993e704d34cc12b264d5440ce67c29b1b530f7516e18,ch19_section_19_1.mp3
+ch19_section_19_2,"Chapter 19, Section 19.2: Surveying the Stars",629-637,629,637,9,56,5938,31795245,1987.18,c9da647de6089872877904ca9365d4f224b163058f8e1beb85bcec9c99d85b93,ch19_section_19_2.mp3
+ch19_section_19_3,"Chapter 19, Section 19.3: Variable Stars: One Key to Cosmic Distances",638-643,638,643,6,37,3842,20608557,1288.01,0748ce76be6a004848a10944215e477b63a7aacc3ed6acc6dd5ff1393397301f,ch19_section_19_3.mp3
+ch19_section_19_4,"Chapter 19, Section 19.4: The H–R Diagram and Cosmic Distances",644-654,644,654,11,47,4901,27998253,1749.86,e41388a379e372509433d5f9166f5b527207b3171e23d177e9daf37c40b32f9e,ch19_section_19_4.mp3
+ch20_introduction,Chapter 20 Introduction: Between the Stars: Gas and Dust in Space,655,655,655,1,5,559,2904621,181.51,cb2517e7805eb5c70c9a82bb5a4b194684b596646704c77f629271157f1adbf2,ch20_introduction.mp3
+ch20_section_20_1,"Chapter 20, Section 20.1: The Interstellar Medium",656-658,656,658,3,19,2046,11583789,723.96,e51811810be8bcff53abd50012e00c49269f80f1838bbe329164e3e41d9635ca,ch20_section_20_1.mp3
+ch20_section_20_2,"Chapter 20, Section 20.2: Interstellar Gas",659-666,659,666,8,49,5130,27878829,1742.4,acab4ef3304d04c6f37008545048f504cbdf7957e26c86d08e23d7a388b8572a,ch20_section_20_2.mp3
+ch20_section_20_3,"Chapter 20, Section 20.3: Cosmic Dust",667-673,667,673,7,45,4683,24557997,1534.85,34d777b7f60c644282e6941174e5d492cc9bad64bc3e830a979f446dcbe212fd,ch20_section_20_3.mp3
+ch20_section_20_4,"Chapter 20, Section 20.4: Cosmic Rays",674-675,674,675,2,13,1284,6836013,427.22,75c75fa1caa264ba0d9132640c810e23b8fe0f3d94ed73fc19384e221ebe2def,ch20_section_20_4.mp3
+ch20_section_20_5,"Chapter 20, Section 20.5: The Life Cycle of Cosmic Material",676-677,676,677,2,15,1564,8409645,525.58,16f5a6eb94fefa3530dcd001ddfb102bb685b3cd499c6987e4b4e5431a0658c7,ch20_section_20_5.mp3
+ch20_section_20_6,"Chapter 20, Section 20.6: Interstellar Matter around the Sun",678-686,678,686,9,42,4645,26307885,1644.22,1bab21c8269dcdee09a2bb7a30331b260e287e98f0baf40638bb981b2d44024a,ch20_section_20_6.mp3
+ch21_introduction,Chapter 21 Introduction: the Birth of Stars and the Discovery of Planets Outside the Solar System,687,687,687,1,5,545,2889261,180.55,e79e7592d0ebf101f817cde0985643473151c50dcf255c88028b1ceb044da049,ch21_introduction.mp3
+ch21_section_21_1,"Chapter 21, Section 21.1: Star Formation",688-696,688,696,9,60,6318,33129261,2070.55,fbcae1110c2d2060d3021014298880c3c2284f973d95f69cbecb27f774a5e18a,ch21_section_21_1.mp3
+ch21_section_21_2,"Chapter 21, Section 21.2: The H–R Diagram and the Study of Stellar Evolution",697-699,697,699,3,20,2062,11154861,697.15,635a567084936649c1ed5d7b287c5ed046d194c4f4c05d8fb5372dcf70b7a11c,ch21_section_21_2.mp3
+ch21_section_21_3,"Chapter 21, Section 21.3: Evidence That Planets Form around Other Stars",700-703,700,703,4,30,2926,15631917,976.97,44b3f9a38253890bca241f559debcb8780e768588a64078816b25304676bc67e,ch21_section_21_3.mp3
+ch21_section_21_4,"Chapter 21, Section 21.4: Planets beyond the Solar System: Search and Discovery",704-711,704,711,8,49,5212,27682605,1730.14,080b648d53f2fb7c3f337bda6e87bb9cf03e546044e9ec134850bd20bf4e9f88,ch21_section_21_4.mp3
+ch21_section_21_5,"Chapter 21, Section 21.5: Exoplanets Everywhere: What We Are Learning",712-717,712,717,6,43,4506,25682349,1605.12,660bd4695020c1c96773804285afaaa7239cb7b228f73b71d35dec0fa91a3e8a,ch21_section_21_5.mp3
+ch21_section_21_6,"Chapter 21, Section 21.6: New Perspectives on Planet Formation",718-728,718,728,11,40,4343,25877421,1617.31,7e6af519997c44c68b38563120c5b8c0075f6ebe440ea4b065fdfebf13b81bf6,ch21_section_21_6.mp3
+ch22_introduction,Chapter 22 Introduction: Stars from Adolescence to Old Age,729,729,729,1,5,497,2633517,164.57,9c284b1cab876f15556e6408117498b660fb43d5d124b4fecee6f600e0670288,ch22_introduction.mp3
+ch22_section_22_1,"Chapter 22, Section 22.1: Evolution from the Main Sequence to Red Giants",730-735,730,735,6,42,4308,23190957,1449.41,1e8e1b25b7c8a695ce111fe50c0fe1087987f9a0be0bb4c7780b047c7b87f37b,ch22_section_22_1.mp3
+ch22_section_22_2,"Chapter 22, Section 22.2: Star Clusters",736-738,736,738,3,21,2177,11599149,724.92,be4cc476f1c0bc6a1fcee76fa956add9bd71e2c4317e63475134440bf17d7ca7,ch22_section_22_2.mp3
+ch22_section_22_3,"Chapter 22, Section 22.3: Checking Out the Theory",739-744,739,744,6,39,3990,21804333,1362.74,29fec14cb5b5ea3baf758c79316f7ac49c5f89a96549ae4dda4bf3e370578350,ch22_section_22_3.mp3
+ch22_section_22_4,"Chapter 22, Section 22.4: Further Evolution of Stars",745-752,745,752,8,60,6374,32824749,2051.52,322258d165b2ca9ca5f7781166396d692133a767e272cfe54ef5dcf147ffbb1a,ch22_section_22_4.mp3
+ch22_section_22_5,"Chapter 22, Section 22.5: The Evolution of More Massive Stars",753-764,753,764,12,49,5042,27979437,1748.69,79b37e1694e04b01ae848db6a5ece634c001f47a325dce1de466b458c6a45301,ch22_section_22_5.mp3
+ch23_introduction,Chapter 23 Introduction: the Death of Stars,765,765,765,1,5,520,2587437,161.69,18352b89319d9c23fd96d884f7ae8251c9c1ba99eab67149a6ba8a107b6b97dd,ch23_introduction.mp3
+ch23_section_23_1,"Chapter 23, Section 23.1: The Death of Low-Mass Stars",766-770,766,770,5,35,3778,19807533,1237.94,6909930b4754ae2a86422935481e5ca7ba0d59727f8949688a4f9b64cd621cd6,ch23_section_23_1.mp3
+ch23_section_23_2,"Chapter 23, Section 23.2: Evolution of Massive Stars: An Explosive Finish",771-777,771,777,7,40,4108,22455597,1403.45,72f6ad7bf8c5ea2dc724c071b7e6398372367b4eaa418f93c642f23803b58c1b,ch23_section_23_2.mp3
+ch23_section_23_3,"Chapter 23, Section 23.3: Supernova Observations",778-784,778,784,7,45,4807,26914989,1682.16,60499e9f60dba79085de9b4108750bf86af49786a92d66f8e574a54b80bf2ced,ch23_section_23_3.mp3
+ch23_section_23_4,"Chapter 23, Section 23.4: Pulsars and the Discovery of Neutron Stars",785-790,785,790,6,38,3917,20833965,1302.1,11220ada04eae6d30b67af6d01bd20623da49112f170daa08f9a990489f031e6,ch23_section_23_4.mp3
+ch23_section_23_5,"Chapter 23, Section 23.5: The Evolution of Binary Star Systems",791-793,791,793,3,26,2732,14349741,896.83,aa6e5dbc026e7b9fd45ccb44fd0cb12c397bff39a2d37a0785cba9b3a13fdd43,ch23_section_23_5.mp3
+ch23_section_23_6,"Chapter 23, Section 23.6: The Mystery of the Gamma-Ray Bursts",794-810,794,810,17,83,8773,49680045,3104.98,0cf17cc1bc93098b519740736e9a2e8775c5a5325a11a6e326b44bb3a430d3e9,ch23_section_23_6.mp3
+ch24_introduction,Chapter 24 Introduction: Black Holes and Curved Spacetime,811,811,811,1,5,507,2616621,163.51,62d718aebd5fc2b24d4209ada32b4ec04b0aff573a574a66ed908b3e4c9df11e,ch24_introduction.mp3
+ch24_section_24_1,"Chapter 24, Section 24.1: Introducing General Relativity",812-816,812,816,5,34,3478,17208621,1075.51,1ffcb54b2a988d796a50752b923dc635513975ecc42ed4b238e08c59eb550a90,ch24_section_24_1.mp3
+ch24_section_24_2,"Chapter 24, Section 24.2: Spacetime and Gravity",817-819,817,819,3,21,2223,10971309,685.68,6506de9a07c2cabccc7aca1d5894e39c47efda9286f24c68f360518840f9a43e,ch24_section_24_2.mp3
+ch24_section_24_3,"Chapter 24, Section 24.3: Tests of General Relativity",820-822,820,822,3,18,1860,9870381,616.87,2819e4cf6b19ee8df660058412c51a8f82204e1d483711c0a1dd586b616e58d7,ch24_section_24_3.mp3
+ch24_section_24_4,"Chapter 24, Section 24.4: Time in General Relativity",823-824,823,824,2,16,1691,8697261,543.55,f31461eda190ba78fd427149ffa1116ea444d6cfc07e24c3c0e1723f2953af70,ch24_section_24_4.mp3
+ch24_section_24_5,"Chapter 24, Section 24.5: Black Holes",825-831,825,831,7,48,4904,24893997,1555.85,287411e2c4129f488523abb950f8b5f1604fa55fbb59b59704f81a66565a56fa,ch24_section_24_5.mp3
+ch24_section_24_6,"Chapter 24, Section 24.6: Evidence for Black Holes",832-835,832,835,4,22,2312,12256173,765.98,da024c8c858689eae1e4d3351ef4cb54013c4526cc6320a582caba24a091bc40,ch24_section_24_6.mp3
+ch24_section_24_7,"Chapter 24, Section 24.7: Gravitational Wave Astronomy",836-848,836,848,13,56,5705,32670381,2041.87,c8b0234c6c901125736b54ac282c800b6639e601073a8149ab324f9c741333d7,ch24_section_24_7.mp3
+ch25_introduction,Chapter 25 Introduction: the Milky Way Galaxy,849,849,849,1,5,445,2287149,142.92,ddd776c09ecb303bd03c16188f0e244e6102843d177bbc3f1a9bc08650388811,ch25_introduction.mp3
+ch25_section_25_1,"Chapter 25, Section 25.1: The Architecture of the Galaxy",850-857,850,857,8,50,5198,26899245,1681.18,ab59ad84f3af18c7569ed7de4f1b6ae45de72bbc4c84bcb954826020ebee5b29,ch25_section_25_1.mp3
+ch25_section_25_2,"Chapter 25, Section 25.2: Spiral Structure",858-861,858,861,4,21,2133,11435949,714.72,0f7cf2e15465c6c16b24dd2e5d6aaf426d71504b536e67a094932a7a176c8a21,ch25_section_25_2.mp3
+ch25_section_25_3,"Chapter 25, Section 25.3: The Mass of the Galaxy",862-864,862,864,3,23,2417,12746157,796.61,6fd46407db87754773a0a59cfbf081155626bfabb7bc18d1e26bf0ab0c2a90d5,ch25_section_25_3.mp3
+ch25_section_25_4,"Chapter 25, Section 25.4: The Center of the Galaxy",865-870,865,870,6,36,3813,20380845,1273.78,93d0973a969a6d552612f523d2794b8ab5d1ebe19edd5ebca68213391f98bd2e,ch25_section_25_4.mp3
+ch25_section_25_5,"Chapter 25, Section 25.5: Stellar Populations in the Galaxy",871-872,871,872,2,19,2049,10901805,681.34,3cb543de0f43eef0ed1f50e59834627807b20e2ee5940c9c84f46b91793a2607,ch25_section_25_5.mp3
+ch25_section_25_6,"Chapter 25, Section 25.6: The Formation of the Galaxy",873-884,873,884,12,48,5251,29312301,1831.99,8d67b1a5c665b555a52977251034a35d2891b54969aa9afc46421ca2c228d027,ch25_section_25_6.mp3
+ch26_introduction,Chapter 26 Introduction: Galaxies,885,885,885,1,6,589,2975661,185.95,6309c1fb8c629508b310ba8ef658d17cad5ab69dda4e24ec3da3e2fdc58cc3db,ch26_introduction.mp3
+ch26_section_26_1,"Chapter 26, Section 26.1: The Discovery of Galaxies",886-888,886,888,3,16,1541,8432301,526.99,f034ddf970b245947f0d98485d2c0d5c65e50f976114fe688af4c5aecceef056,ch26_section_26_1.mp3
+ch26_section_26_2,"Chapter 26, Section 26.2: Types of Galaxies",889-893,889,893,5,32,3363,18664749,1166.52,90ba76caab8769799f78c93afb50fddec9bbc6616d1a8aef64c1be573a577284,ch26_section_26_2.mp3
+ch26_section_26_3,"Chapter 26, Section 26.3: Properties of Galaxies",894-896,894,896,3,17,1699,9202605,575.14,5d46636c1dc71aaa8567e20a3d0c86e417a75dd68b60dbb4c421a6ee84ecd48f,ch26_section_26_3.mp3
+ch26_section_26_4,"Chapter 26, Section 26.4: The Extragalactic Distance Scale",897-900,897,900,4,21,2102,11434797,714.65,6fc2d18d820151dff83887a73ba6bd72b817a736ade5b11091bb79ff122e0225,ch26_section_26_4.mp3
+ch26_section_26_5,"Chapter 26, Section 26.5: The Expanding Universe",901-914,901,914,14,65,6853,38863149,2428.92,967d37cbb72bb5caca3900dc00690b7bbe9670fb8492764d929173dccd4004b2,ch26_section_26_5.mp3
+ch27_introduction,"Chapter 27 Introduction: Active Galaxies, Quasars, and Supermassive Black Holes",915,915,915,0,4,410,2303661,143.95,a4ecc2b73c0dacf313551f1768f56338ce810da6aa3d3b33c4dd57df36659eaf,ch27_introduction.mp3
+ch27_section_27_1,"Chapter 27, Section 27.1: Quasars",915-922,915,922,8,46,4767,25779501,1611.19,417bf6364ee855c32eaeb76fc37be64252cef75816a3d1edc0de0cfd13ee3284,ch27_section_27_1.mp3
+ch27_section_27_2,"Chapter 27, Section 27.2: Supermassive Black Holes: What Quasars Really Are",923-930,923,930,8,56,5782,29864109,1866.48,772190c599ee366cc9038a2d87beb9fa60a0ac2969d2e971f7dbff27a711eed2,ch27_section_27_2.mp3
+ch27_section_27_3,"Chapter 27, Section 27.3: Quasars as Probes of Evolution in the Universe",931-942,931,942,12,65,6927,37388589,2336.76,3db743578bfbab600d6b4617d82cc3c34e93db29a1f5c25719784d6e2816d51b,ch27_section_27_3.mp3
+ch28_introduction,Chapter 28 Introduction: the Evolution and Distribution of Galaxies,943,943,943,1,5,576,3004461,187.75,d8213805b910b0b8f332f02096f7b7e3c91ac0be3a767cf65f6ce018a4ab8eef,ch28_introduction.mp3
+ch28_section_28_1,"Chapter 28, Section 28.1: Observations of Distant Galaxies",944-951,944,951,8,45,4706,25445805,1590.34,d4662f39f0c6e7030654cc07366ef9f68ba3eff6c6423f70e53ef11faa3ad597,ch28_section_28_1.mp3
+ch28_section_28_2,"Chapter 28, Section 28.2: Galaxy Mergers and Active Galactic Nuclei",952-957,952,957,6,40,4188,23222445,1451.38,30ff2455595c9ef81f61d3cd585e2380cfef6e62aea1bf2f12498b5e9a78f9f8,ch28_section_28_2.mp3
+ch28_section_28_3,"Chapter 28, Section 28.3: The Distribution of Galaxies in Space",958-970,958,970,13,72,7720,40999725,2562.46,223a5f0e6edb533113e120c8356f988edd931e9e658b805dad4de3e678a161f7,ch28_section_28_3.mp3
+ch28_section_28_4,"Chapter 28, Section 28.4: The Challenge of Dark Matter",971-977,971,977,7,45,4628,24693549,1543.32,80d42a2f470c8f8b9520b2bd27e7d8d0447c557e85bec3184e3d74d596f3fc2a,ch28_section_28_4.mp3
+ch28_section_28_5,"Chapter 28, Section 28.5: The Formation and Evolution of Galaxies and Structure in the Universe",978-992,978,992,15,61,6493,37794477,2362.13,7238f3f7af7d315bfaaf18ca91d9dae5a05487b1aeef59d03351ba3b2aa4b6e9,ch28_section_28_5.mp3
+ch29_introduction,Chapter 29 Introduction: the Big Bang,993,993,993,1,4,354,1983405,123.94,df4f68497b2ef72dc23d938ce9fb72cc3a9a32732ecdc107069234263b7a3512,ch29_introduction.mp3
+ch29_section_29_1,"Chapter 29, Section 29.1: The Age of the Universe",994-1000,994,1000,7,45,4621,24694701,1543.39,ab4a0c567a3c54c9905b2bc574992c9c8cefcbf9fe95753c99cbabe0b55e48c4,ch29_section_29_1.mp3
+ch29_section_29_2,"Chapter 29, Section 29.2: A Model of the Universe",1001-1008,1001,1008,8,55,5742,30065325,1879.06,55abe0052e5fadedd4b5159c2a659bbb298fa93e8a7c42583e3f6ebd01aba969,ch29_section_29_2.mp3
+ch29_section_29_3,"Chapter 29, Section 29.3: The Beginning of the Universe",1009-1014,1009,1014,6,36,3750,19691949,1230.72,08437ac08195b1c76c17b95a7b814df9c3eecf1d288594a603faf9d51b13813f,ch29_section_29_3.mp3
+ch29_section_29_4,"Chapter 29, Section 29.4: The Cosmic Microwave Background",1015-1021,1015,1021,7,49,5176,28329645,1770.58,dcb7b0f4e31402d1463769a985866e161545bc5936a50d370d3fa42776e694d9,ch29_section_29_4.mp3
+ch29_section_29_5,"Chapter 29, Section 29.5: What Is the Universe Really Made Of?",1022-1027,1022,1027,6,35,3598,19645485,1227.82,7c92aca676becf03b09403a9c56647feab80320d6987b02d9d7ef2921c699cf2,ch29_section_29_5.mp3
+ch29_section_29_6,"Chapter 29, Section 29.6: The Inflationary Universe",1028-1031,1028,1031,4,35,3571,18853677,1178.33,b5da9efef3bf7ee24b518359d7d619d8d587feff16966dd13ba9adc037eb6089,ch29_section_29_6.mp3
+ch29_section_29_7,"Chapter 29, Section 29.7: The Anthropic Principle",1032-1042,1032,1042,11,44,4734,28000173,1749.98,65a7cfb3543d3beb4617677c897cde06341c091890d388723e6ad4b83725a62a,ch29_section_29_7.mp3
+ch30_introduction,Chapter 30 Introduction: Life in the Universe,1043,1043,1043,1,5,549,2743725,171.46,7c57bb1a1066437e3b14381c235775466a84ccb4e7601d215de595cce54867e5,ch30_introduction.mp3
+ch30_section_30_1,"Chapter 30, Section 30.1: The Cosmic Context for Life",1044-1045,1044,1045,2,18,1956,10123437,632.69,c7a012e4c46ee9533d2641ac081c71fe79fcad8d67c510ccd32ce7d060979c7a,ch30_section_30_1.mp3
+ch30_section_30_2,"Chapter 30, Section 30.2: Astrobiology",1046-1054,1046,1054,9,55,5769,31933101,1995.79,6785894d2dd8b8f1461e0fd58ec80bf79b69275d43132a727b0fe8cdb485f25e,ch30_section_30_2.mp3
+ch30_section_30_3,"Chapter 30, Section 30.3: Searching for Life beyond Earth",1055-1062,1055,1062,8,61,6253,34065837,2129.09,a717752c28db6f4cca624c6fca149a14bb18bc866636edc00191b2cc8d4e121a,ch30_section_30_3.mp3
+ch30_section_30_4,"Chapter 30, Section 30.4: The Search for Extraterrestrial Intelligence",1063-1082,1063,1082,20,84,8944,50393133,3149.54,34a54c3239dc14c5d754b98a158cc30c045932f69de45a5ceedc214c223c1018,ch30_section_30_4.mp3
+backmatter_back_187,Appendix a: How to Study for an Introductory Astronomy Class,1083-1084,1083,1084,2,10,1042,5035821,314.71,aea8e33932a1a2af4d7e89b6fd45f405fab2190081f53935116eb55d87fad3c2,backmatter_back_187.mp3
+backmatter_back_188,"Appendix B: Astronomy Websites, Images, and Apps",1085-1090,1085,1090,6,14,1534,14084013,880.22,602d2cbde6220faf630e600f6f333b76ccfc34a119b1e82cd094d2d0e65deba0,backmatter_back_188.mp3
+backmatter_back_189,Appendix C: Scientific Notation,1091-1094,1091,1094,4,17,1694,10826541,676.63,404da445c9c3591a6f9de1ace1fc3412778a4e85bcb130541796590cd1031198,backmatter_back_189.mp3
+backmatter_back_190,Appendix D: Units Used in Science,1095-1096,1095,1096,2,8,756,4626861,289.15,47552a93ffdafb01df8c90d8b42e1b1d48e1772355e2aeeac0e5719d39e6c30a,backmatter_back_190.mp3
+backmatter_back_191,Appendix E: Some Useful Constants for Astronomy,1097-1098,1097,1098,2,4,339,2478381,154.87,7845584ac7c69c6eac129958bb2330a31bd59a63cbac702ec4509508a9b4672e,backmatter_back_191.mp3
+backmatter_back_192,Appendix F: Physical and Orbital Data for the Planets,1099-1100,1099,1100,2,7,705,5228973,326.78,094880a0e9219a585306ab424b68e9ac50b6ff6ca4e379f58d436077c5eb33f7,backmatter_back_192.mp3
+backmatter_back_193,Appendix G: Selected Moons of the Planets,1101-1104,1101,1104,4,9,987,6460461,403.75,739555505c15dd8e2aa20f1a1169a2f06a1cb3f73825c13354d4097df31a623f,backmatter_back_193.mp3
+backmatter_back_194,Appendix H: Future Total Eclipses,1105-1106,1105,1106,2,4,389,2674221,167.11,00c9846aa89c8c2af76ebdfc0dc6355e8a20499805f1d3dcbc62a920c8eef4a2,backmatter_back_194.mp3
+backmatter_back_195,"Appendix I: the Nearest Stars, Brown Dwarfs, and White Dwarfs",1107-1110,1107,1110,4,10,1061,6852141,428.23,e79df64b60811cca366814b3f0f3a834e7edfbdd49589f812332d7ef19946627,backmatter_back_195.mp3
+backmatter_back_196,Appendix J: the Brightest Twenty Stars,1111-1112,1111,1112,2,8,878,6628653,414.26,f8d8b58e814e7d17b6f9c9944dbb9c81a9fa030776e9452da399e19392243985,backmatter_back_196.mp3
+backmatter_back_197,Appendix K: the Chemical Elements,1113-1118,1113,1118,6,14,1508,10318893,644.9,192dfa840e194f2f5b9d8ae4eea58da8440cd339361a21b2dbf60907eaf83a29,backmatter_back_197.mp3
+backmatter_back_198,Appendix L: the Constellations,1119-1124,1119,1124,6,13,1346,6918957,432.41,52be253bbb5288df11dee4ce7dce4e496dcf4be7d4bba2ad13581fc302483e76,backmatter_back_198.mp3
+backmatter_back_199,Appendix M: Star Chart and Sky Event Resources,1125-1126,1125,1126,2,4,341,2714541,169.63,286bf4d82eddbafcfe03a3870da1ce8ce3726bf5137397cedbb41828a64cc17b,backmatter_back_199.mp3
+backmatter_index,Index,1127-1133,1127,1133,7,27,3007,37718829,2357.4,9021fa2791694e14a1aacfe393bcb177bb56070fa4c27f80b75d6adff6a9f52d,backmatter_index.mp3
