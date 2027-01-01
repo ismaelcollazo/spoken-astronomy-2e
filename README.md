@@ -5,7 +5,7 @@ This is a spoken edition of Astronomy 2e, the OpenStax textbook by Rice Universi
 ## What is included
 
 - Print pages 1 to 1133, spoken in 200 modules, in book order — the whole printed book, including the appendices (print pages 1083 to 1126) and the Index (print pages 1127 to 1133).
-- 61.4 hours of audio in all.
+- 61.0 hours of audio in all.
 - The full text of the spoken edition, in Astronomy_2e_ACCESSIBLE.txt.
 - A list of every module, its print pages, and its length, in FINAL_MANIFEST.csv.
 
